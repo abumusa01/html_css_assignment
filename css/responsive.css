@@ -1,0 +1,586 @@
+@media screen and (max-width: 992px){
+.header_section{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    max-width: 992px;
+    padding: 0 25px; 
+    margin: 0 0 64px 0;
+}
+    ul{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    justify-content: center;
+    gap: 38px;
+    list-style: none;
+}
+/* =======Hero Section======= */
+.hero_section{
+    width: 992px;
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    gap: 127px;
+    margin: 0;
+    padding: 0 25px;
+}
+/* ==========Brand Section============= */
+.brand{
+    margin-top: -165px;
+    background-color: #FFFFFF;
+}
+.brand_name{
+    margin: 46px 0;
+    display: inline-flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    width: 400px;
+    align-items: center;
+    gap: 90px;
+    padding: 46px 25px 0 25px;
+}
+/* ======= Features Section Start ======= */
+.feature{
+    margin: 0;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0;
+    padding: 58px 25px;
+    border-block: 1px solid rgba(112, 112, 112, 0.15);
+    width: 992px;
+}
+/* =========== Benefit Section Start =========== */
+.benefit{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 992px;
+    margin: 0;
+    padding: 0 25px;
+}
+
+/* =========== Our Star Section Start =========== */
+.star_section{
+    margin-bottom: 197px;
+}
+.star_section .star{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 992px;
+    margin: 0;
+    padding: 0 25px;
+}
+/* =========== Our Features Section Start =========== */
+.our_features{
+    width: 992px;
+    text-align: left;
+    margin: 0;
+    padding: 0 25px;
+}
+.our_features .item{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: nowrap;
+    width: 992px;
+    margin: 0;
+    padding: 0 25px;
+}
+.our_features .item_1:nth-of-type(1){
+    order: 1;
+}
+.our_features .item_1:nth-of-type(2){
+    order: 3;
+}
+.our_features .item_1:nth-of-type(3){
+    order: 2;
+}
+.our_features .item_1:nth-of-type(4){
+    order: 4;
+}
+/* =========== Product Section Start =========== */
+.product_section .product{
+    width: 992px;
+    margin: 0;
+    padding: 0 25px;
+}
+
+.product_section .item{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    text-align: center;   
+    width: 992px;
+    margin: 0;
+    gap: 10px; 
+    margin: 0;
+    padding: 0 25px;
+}
+.product_section .text{
+    width: 992px;
+    padding: 0 25px;
+    margin: 0;
+}
+/* =========== Veggie Foods Section Start =========== */
+.veggie_food{
+    margin: 193px 0 0 0;
+    background-image: url(../img/veggie_foodds.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 992px;
+}
+/* =========== Footer Section Start ===========  */
+.footer_section .item{
+    display: flex;
+    justify-content: space-between;
+    padding: 86px 0 0 25px;
+    width: 992px;
+    margin: 0;
+    /* gap: 190px; */
+}
+.footer_section .subscribe input{
+    background-color: #F0F1EC;
+    padding: 12px;
+    border: none;
+    margin-right: 5px;
+}
+footer .pra{
+    width: 992px;
+    margin: 0;
+    padding: 0 25px;
+}
+}
+/* =========Medium Devise============ */
+/* =========Medium Devise============ */
+@media (max-width: 768px) {
+.header_section{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-bottom: 64px;
+    max-width: 768px;
+    padding: 0 25px;
+}
+/* =======Hero Section======= */
+.hero_section{
+    max-width: 768px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: start;
+    gap: 127px;
+}
+.right_side img{
+    margin-right: 15px;
+    /* position: relative; */
+}
+.brand{
+    margin-top: 25px;
+    background-color: #FFFFFF;
+}
+.brand_name{
+    margin: 36px 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: nowrap;
+    width: 768px; 
+    gap: 50px;
+    padding: 46px 0;
+}
+/* ======= Features Section Start ======= */
+.feature{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 35px;
+    padding: 58px 25px;
+    border-block: 1px solid rgba(112, 112, 112, 0.15);
+    width: 768px;
+}
+.feature .item{
+    display: flex;
+    align-items: start;
+    text-align: center;
+    padding: 13px 0;
+    width: 40%;
+}
+/* =========== Benefit Section Start =========== */
+.benefit_section{
+    margin-top: 70px;
+    margin-bottom: 50px;
+}
+.benefit{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    width: 768px;
+}
+.benefit .right{
+    padding-top: 25px;
+    margin-left: 0;
+    text-align: center;
+}
+/* =========== Our Star Section Start =========== */
+.star_section{
+    margin: 150px 0 75px 0;
+}
+.star_section .star{
+    display: flex;
+    flex-flow: column-reverse wrap;
+    align-items: center;
+    width: 768px;
+    margin: 0;
+}
+.star_section .sidebar_left{
+    margin: 50px 0 15px 0;
+    text-align: center;
+}
+.star_section .item{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 0 0 30px 0;
+}
+.sidebar_right img{
+    margin-top: -100px;
+    padding: 50px 50px 50px 50px ;
+}
+/* =========== Our Features Section Start =========== */
+.our_features{
+    width: 768px;
+    margin: 0;
+}
+.our_features .item{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    width: 768px;
+    margin: 0;
+}
+.our_features .item_1{
+    display: flex;
+    align-content: stretch;
+    flex: 1;
+    margin: 0;
+}
+/* =========== Product Section Start =========== */
+.product_section{
+   margin-top: 92px;
+}
+.product_section .text{
+    margin: 0;
+    text-align: center;
+    width: 768px;
+}
+.product_section .item{
+    display: flex;
+    justify-content: space-around;
+    text-align: center; 
+    flex-wrap: wrap;  
+    width: 768px; 
+}
+/* =========== Veggie Foods Section Start =========== */
+.veggie_food{
+    margin-top: 193px;
+    background-image: url(../img/veggie_foodds.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 768px;
+}
+/* =========== Footer Section Start ===========  */
+.footer_section .item{
+    width: 768px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding-top: 86px;
+    /* gap: 190px; */
+}
+footer .pra{
+    width: 768px;
+}
+}
+/* ===================Mobile Version================= */
+/* ===================Mobile Version================= */
+@media screen and (max-width: 576px) {
+.container{
+    max-width: 576px;
+    margin: 0 auto;
+    padding: 0 25px;
+}
+nav{
+  display: none;
+}
+/* =======Hero Section======= */
+.hero_section{
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    gap: 127px;
+    text-align: center;
+    width: 100%;
+}
+button{
+    background-color: #06C167;
+    font-size: 16px;
+    font-weight: 400;
+    color: #FFFFFF;
+    padding: 24px 28px;
+    margin-top: 30px;
+    /* margin-bottom: 130px; */
+    border: none;
+    width: 100%;
+}
+.right_side{
+    position: relative;
+}
+.right_side img{
+    margin-right: 0;
+   width: 100%;
+    /* position: relative; */
+}
+.right_side .gen{
+    /* position: relative; */
+}
+.right_side .image_1{
+    width: 35%;
+    position: absolute;
+    bottom: 0;
+    right: -10px;
+}
+.right_side .image_2{
+    width: 60%;
+    position: absolute;
+    top: 78%;
+    left: 96px;
+}
+.right_side .image_3{
+    width: 60%;
+    position: absolute;
+    top: 90%;
+    right: 96px;
+}
+.brand{
+    margin-top: 65px;
+    background-color: #FFFFFF;
+}
+.brand_name{
+    margin: 46px 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: center;
+    width: 100%; 
+    gap: 100px;
+    padding: 46px 0;
+}
+/* ======= Features Section Start ======= */
+.feature{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 35px;
+    padding: 58px 25px;
+    border-block: 1px solid rgba(112, 112, 112, 0.15);
+    width: 100%;
+}
+.feature .item{
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 13px 0;
+}
+.feature .item i{
+    background-color: #F3FCF7;
+    color: #06C167;
+    font-size: 33px;
+    align-items: center;
+    padding: 22px 18px;
+    margin-bottom: 20px;
+}
+/* =========== Benefit Section Start =========== */
+.benefit{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    width: 100%;
+}
+.benefit .right{
+    /* padding-top: -25px; */
+    margin-left: 0;
+    text-align: center;
+}
+.benefit .left{
+    width: 100%;
+    background-color: #F3FAFB;
+    text-align: center;
+    padding: 25px 22px 25px 22px;
+    margin: 0;
+}
+.benefit .left img{
+    margin: -70px 0 0 0;
+    width: 100%;
+}
+.benefit .right .list{
+    margin-bottom: 21px;
+    font-size: 16px;
+    font-weight: 400;
+    text-align: left;
+}
+/* =========== Our Star Section Start =========== */
+.star_section{
+    margin: 150px 0 75px 0;
+}
+.star_section .star{
+    display: flex;
+    flex-flow: column-reverse wrap;
+    align-items: center;
+    width: 100%;
+    margin: 0;
+}
+.star_section .sidebar_left{
+    margin: 50px 0 15px 0;
+    text-align: center;
+}
+.star_section .item{
+    display: flex;
+    justify-content: center;
+    flex-flow: column wrap;
+    /* align-items: center; */
+    gap: 50px;
+    text-align: center;
+    margin: 0 0 30px 0;
+    width: 100%;
+}
+.sidebar_right img{
+    width: 100%;
+    margin-top: -100px;
+    padding: 50px 50px 50px 50px ;
+}
+/* =========== Our Features Section Start =========== */
+.our_features{
+    width: 100%;
+    margin: 0;
+}
+.our_features .item{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    width: 100%;
+    margin: 0;
+}
+.our_features .item_1{
+    display: flex;
+    align-content: stretch;
+    flex-flow: column wrap;
+    flex: 1;
+    margin: 0;
+}
+.our_features .item_1:nth-of-type(1){
+    order: 1;
+}
+.our_features .item_1:nth-of-type(2){
+    order: 2;
+}
+.our_features .item_1:nth-of-type(3){
+    order: 4;
+}
+.our_features .item_1:nth-of-type(4){
+    order: 3;
+}
+/* =========== Product Section Start =========== */
+.product_section{
+    max-width: 576px;
+    margin: 92px 0  0   0;
+}
+.product_section .product .text{
+    margin-left: 0;
+    text-align: center;
+    max-width: 576px;
+}
+.product_section .item{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    text-align: center; 
+    flex-wrap: wrap;  
+    max-width: 576px; 
+    margin-left: 0;
+}
+/* =========== Veggie Foods Section Start =========== */
+.veggie_food{
+    margin-top: 93px;
+    background-image: url(../img/veggie_foodds.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    max-width: 576px;
+}
+.veggie_food h2{
+    font-size: 50px;
+    font-weight: 600;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 10px 97px 37px 74px;
+}
+/* =========== Footer Section Start ===========  */
+.footer_section .item{
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: center;
+    text-align: center;
+    padding-top: 86px;
+    max-width: 576px;
+    align-items: center;
+    margin: 0;
+    /* gap: 190px; */
+}
+.footer_section .item_1{
+   width: 100%;
+   margin: 0;
+   display: block;
+}
+.footer_section .item img{
+    max-width: 576px;
+    margin-bottom: 41px;
+}
+.footer_section .about{
+width: 100%;;
+}
+.footer_section .company{
+    width: 100%;
+}
+.footer_section .get_in_tuch{
+   width: 100%;
+}
+.footer_section .subscribe input{
+    background-color: #F0F1EC;
+    padding: 12px 25px;
+    border: none;
+    margin-right: 15px;
+    width: 100%;
+}
+footer .pra{
+    text-align: center;
+    font-size: 16px;
+    font-weight: 400;
+    color: #1D1D1F;
+    max-width: 576px;
+    margin: 90px 0 38px 0;
+}
+}
